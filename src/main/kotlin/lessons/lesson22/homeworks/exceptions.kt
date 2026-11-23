@@ -1,8 +1,29 @@
 package org.example.lessons.lesson22.homeworks
 
 //Воспроизвести фрагменты кода, которые могут привести к возникновению исключений:
-
+//Задание 9. Оберни все вызовы из предыдущего задания в блок try-catch и создай для каждого типа ошибки свой catch блок
+//
 fun main() {
+    val arg1: String? = null
+    println(arg1!!.length)
+
+    val arg2 = listOf(10, 20, 30)
+    println(arg2[5])
+
+    val arg3: Any = "Hello"
+    val number1 = arg3 as Int
+
+    val number2 = "Kotlin".toInt()
+
+    check(false) {
+        "Операция невозможна в текущем состоянии"
+    } // 6. IllegalStateException
+
+    val list = mutableListOf<ByteArray>()
+    while (true) {
+        list.add(ByteArray(1024 * 1024))
+    }
+
     ///NullPointerException
     try {
         null!!
@@ -56,8 +77,7 @@ fun main() {
 fun a() {
     a()
 }
-//Задание 9. Оберни все вызовы из предыдущего задания в блок try-catch и создай для каждого типа ошибки свой catch блок
-//
+
 //Задание 10. Напиши функцию, которая принимает nullable аргумент типа Any и в блоке try/catch выполни набор действий с этим аргументом которые могут потенциально вызвать одно из исключений в этом же порядке:
 //
 //NullPointerException
