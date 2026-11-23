@@ -1,4 +1,4 @@
-package org.example.lessons.lesson22.homeworks
+package org.example.lessons.lesson21.homeworks
 
 //Задача 1
 //Напишите функцию analyzeDataType, принимающую параметр типа Any. Функция должна определить тип аргумента и вывести соответствующее сообщение:
