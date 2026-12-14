@@ -1,4 +1,4 @@
-package org.example.lessons.lesson28.homeworks
+package org.example.lessons.lesson27.homeworks
 
 //Задание 1
 //Создай Enum со статусами прохождения теста (passed, broken, failed).
