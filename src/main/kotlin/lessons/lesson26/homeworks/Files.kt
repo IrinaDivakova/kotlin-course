@@ -1,4 +1,4 @@
-package org.example.lessons.lesson26
+package org.example.lessons.lesson26.homeworks
 
 import java.io.File
 
