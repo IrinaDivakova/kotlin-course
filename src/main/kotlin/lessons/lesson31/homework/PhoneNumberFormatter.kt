@@ -10,8 +10,7 @@ class PhoneNumberFormatter {
 //        if (phoneNumberToValidate.length != 10 && phoneNumberToValidate.length !=11) {
 //            throw IllegalArgumentException("Некорректная длина номера")
 //        }
-        if (phoneNumberToValidate.length == 11) {
-            val normalizedDigits = when (phoneNumberToValidate.length) {
+        val normalizedDigits = when (phoneNumberToValidate.length) {
                 11 -> {
                     if (phoneNumberToValidate[0] != '7' && phoneNumberToValidate[0] != '8') {
                         throw IllegalArgumentException("Номер из 11 цифр должен начинаться на 7 или 8")
@@ -28,7 +27,9 @@ class PhoneNumberFormatter {
             val part3 = normalizedDigits.substring(8, 10)
 
             return "+7 ($code) $part1-$part2-$part3"
-        } } }
+        }
+
+}
 
 
 

@@ -15,6 +15,7 @@ class PhoneNumberFormatterTest {
   assertEquals(expected, actual)
  }
 
+
  @ParameterizedTest
  @ValueSource(strings = ["12345", "+1 (922) 941-11-11"])
  fun invalidPhoneTest(source: String) {
